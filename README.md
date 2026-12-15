@@ -30,7 +30,7 @@ O sistema conta com cinco funcionalidades principais:
 
 Acesse a versão web para visualizar e experimentar as funcionalidades do sistema:
 
-**[Acessar demonstração do sistema](COLOQUE_AQUI_O_LINK_DO_GITHUB_PAGES)**
+**[Acessar demonstração do sistema](https://greiciele-bonina.github.io/FitLife/)**
 
 ## 📂 Estrutura do projeto
 
